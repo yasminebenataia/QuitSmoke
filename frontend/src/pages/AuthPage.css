@@ -1,0 +1,72 @@
+.auth-page {
+  position: relative; z-index: 1;
+  min-height: 100vh;
+  display: grid; place-items: center;
+  padding: 24px;
+}
+
+.auth-brand {
+  position: absolute; top: 24px; left: 6vw;
+  display: flex; gap: 8px; align-items: center;
+  font-family: "Playfair Display", serif; font-size: 1.4rem; font-weight: 700;
+  color: var(--violet-dark);
+}
+
+.auth-card {
+  width: 100%; max-width: 420px; padding: 40px 34px;
+  background: rgba(255, 255, 255, .55);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, .75);
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(107, 74, 158, .18);
+  text-align: center;
+  animation: pop .7s ease both;
+}
+
+.auth-logo { color: var(--violet); margin-bottom: 6px; }
+.auth-card h1 { font-size: 2.2rem; color: var(--violet-dark); }
+.auth-sub { color: var(--muted); font-size: .92rem; margin: 6px 0 24px; }
+
+.role-switch { display: flex; background: rgba(255, 255, 255, .6); border-radius: 14px; padding: 4px; margin-bottom: 14px; }
+.role-switch button {
+  flex: 1; padding: 10px; border: none; border-radius: 11px;
+  background: transparent; color: var(--muted); font-size: .85rem; cursor: pointer; transition: .25s;
+}
+.role-switch button.on { background: var(--violet); color: #fff; }
+
+.field {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255, 255, 255, .85); border-radius: 14px;
+  padding: 0 16px; margin-bottom: 14px; color: var(--muted);
+  border: 1px solid transparent; transition: .25s;
+}
+.field:focus-within { border-color: var(--lavender); box-shadow: 0 0 0 4px rgba(201, 184, 232, .3); }
+.field input {
+  flex: 1; border: none; outline: none; background: transparent;
+  padding: 15px 0; font-family: inherit; font-size: .95rem; color: var(--text);
+}
+.eye { background: none; border: none; color: var(--muted); cursor: pointer; display: grid; }
+
+.auth-error { background: rgba(232, 120, 120, .15); color: #b04848; padding: 10px; border-radius: 10px; font-size: .85rem; margin-bottom: 12px; }
+.auth-ok { background: rgba(120, 190, 140, .2); color: #3f7a52; padding: 10px; border-radius: 10px; font-size: .88rem; margin-bottom: 14px; }
+
+.auth-submit {
+  width: 100%; display: flex; justify-content: center; align-items: center; gap: 8px;
+  padding: 15px; border: none; border-radius: 14px;
+  background: linear-gradient(135deg, var(--violet), #b58bc9); color: #fff;
+  font-size: 1rem; font-weight: 500; cursor: pointer;
+  box-shadow: 0 10px 25px rgba(142, 107, 191, .4); transition: .25s;
+}
+.auth-submit:hover { transform: translateY(-2px); }
+.auth-submit:disabled { opacity: .6; cursor: wait; }
+
+.auth-switch { margin-top: 20px; font-size: .88rem; color: var(--muted); }
+.auth-switch a { color: var(--violet-dark); font-weight: 600; }
+
+/* Écran « Inscription réussie » */
+.auth-success { padding: 20px 0; color: var(--violet-dark); animation: pop .5s ease both; }
+.auth-success svg { color: #5fae7a; margin-bottom: 12px; }
+.auth-success .auth-sub { margin-bottom: 0; }
+
+@keyframes pop { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }

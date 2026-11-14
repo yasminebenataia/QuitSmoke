@@ -1,0 +1,30 @@
+.sec-title { display: flex; align-items: center; gap: 8px; font-size: 1.15rem; color: var(--violet-dark); margin: 0 0 14px; }
+.badge-inline { background: #e0708a; color: #fff; font-family: "Poppins", sans-serif; font-size: .72rem; padding: 2px 9px; border-radius: 999px; }
+
+.invite-card { padding: 28px; margin: 24px 0 30px; }
+.invite-card h2 { font-size: 1.3rem; color: var(--violet-dark); margin-bottom: 14px; }
+.relation-picker { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.invite-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.invite-row input {
+  flex: 1; min-width: 240px; padding: 14px 18px; border-radius: 14px; border: 1px solid transparent;
+  background: rgba(255, 255, 255, .9); font-family: inherit; font-size: .95rem; color: var(--text); outline: none; transition: .25s;
+}
+.invite-row input:focus { border-color: var(--lavender); box-shadow: 0 0 0 4px rgba(201, 184, 232, .3); }
+.invite-card small { display: block; margin-top: 12px; color: var(--muted); font-size: .82rem; }
+
+.family-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: start; }
+
+.person-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; margin-bottom: 12px; flex-wrap: wrap; }
+.person-info { flex: 1; min-width: 160px; display: flex; flex-direction: column; line-height: 1.4; }
+.person-info b { font-size: .98rem; word-break: break-all; }
+.person-info span { font-size: .82rem; color: var(--muted); }
+
+.follow-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+.follow-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 28px 20px; transition: .3s; }
+.follow-card:hover { transform: translateY(-6px); box-shadow: 0 20px 44px rgba(142, 107, 191, .25); }
+.avatar.big { width: 68px; height: 68px; font-size: 1.3rem; margin-bottom: 6px; }
+.follow-card b { font-size: 1.1rem; }
+.follow-card span { font-size: .82rem; color: var(--muted); }
+.follow-card em { margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; font-style: normal; font-weight: 500; color: var(--violet-dark); }
+
+@media (max-width: 1000px) { .family-grid { grid-template-columns: 1fr; } }
